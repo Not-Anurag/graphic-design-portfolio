@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOT.YBHAV — Graphic Design, Poster Masking &amp; Album Covers</title>
+  <meta
+    name="description"
+    content="Portfolio of Not.Ybhav — Graphic Designer creating creative artworks, layered poster masking, expressive typography, and album covers."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle ambient film grain overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Not.Ybhav Home">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span class="brand-text">NOT<span class="accent">.</span>YBHAV</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#works">Works</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#contact" class="btn btn-sm btn-primary">Commission</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero" id="heroSection">
+      <div class="hero-reel-stage" aria-hidden="true">
+        <div class="hero-reel-wall" id="heroReelWall"></div>
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-meta">
+          <span class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Available for Commissions
+          </span>
+          <span class="mono-tag">PORTFOLIO // 2026</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="title-line">CRAFTING</span>
+          <span class="title-line">POSTERS &amp; <em class="serif-italic">VISUAL</em></span>
+          <span class="title-line">STORIES<span class="accent">.</span></span>
+        </h1>
+
+        <p class="hero-subtitle">
+          I’m <strong>Not.Ybhav</strong> — a graphic designer passionate about creating expressive
+          <strong>poster masking</strong>, <strong>creative artworks</strong>, bold
+          <strong>typography</strong>, and <strong>album covers</strong>.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#works" class="btn btn-primary">
+            Explore Works
+            <span aria-hidden="true">↓</span>
+          </a>
+          <a href="#contact" class="btn btn-ghost">Contact Me</a>
+        </div>
+
+        <div class="hero-stats" aria-label="Portfolio Highlights">
+          <div class="stat-item">
+            <span class="stat-num">13</span>
+            <span class="stat-label">Featured Works</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-num">04</span>
+            <span class="stat-label">Core Disciplines</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-num">@not.ybhav</span>
+            <span class="stat-label">Instagram Studio</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Works Showcase Carousel -->
+    <section id="works" class="works-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">01 / SELECTED ARCHIVE</span>
+            <h2 class="section-title">Works Showcase</h2>
+          </div>
+          <p class="section-hint">
+            Tiles start in <strong>black &amp; white</strong> — hover any piece to
+            <strong>pop it up in full color</strong>, or click to inspect full size.
+          </p>
+        </div>
+
+        <!-- Filters & One-by-One Carousel Controls -->
+        <div class="carousel-toolbar">
+          <div class="filter-pills" role="tablist" aria-label="Filter artworks by category">
+            <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">
+              All <span class="pill-count">13</span>
+            </button>
+            <button class="filter-btn" data-filter="Poster Masking" role="tab" aria-selected="false">
+              Poster Masking
+            </button>
+            <button class="filter-btn" data-filter="Graphic Design" role="tab" aria-selected="false">
+              Graphic Design
+            </button>
+            <button class="filter-btn" data-filter="Editorial &amp; Album" role="tab" aria-selected="false">
+              Editorial &amp; Album
+            </button>
+            <button class="filter-btn" data-filter="Sports &amp; Auto" role="tab" aria-selected="false">
+              Sports &amp; Auto
+            </button>
+          </div>
+
+          <div class="carousel-controls">
+            <span class="slide-counter" id="slideCounter" aria-live="polite">01 / 13</span>
+            <button
+              type="button"
+              class="ctrl-btn ctrl-autoplay is-playing"
+              id="autoplayToggle"
+              aria-pressed="true"
+              title="Toggle auto-slide"
+            >
+              <span class="autoplay-dot" aria-hidden="true"></span>
+              <span id="autoplayLabel">Auto</span>
+            </button>
+            <button
+              type="button"
+              class="ctrl-btn ctrl-arrow"
+              id="prevBtn"
+              aria-label="Previous artwork"
+              title="Slide previous (←)"
+            >
+              ←
+            </button>
+            <button
+              type="button"
+              class="ctrl-btn ctrl-arrow"
+              id="nextBtn"
+              aria-label="Next artwork"
+              title="Slide next (→)"
+            >
+              →
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Full-bleed Horizontal Carousel Viewport -->
+      <div class="carousel-viewport" id="carouselViewport" tabindex="0" aria-label="Poster Works Carousel">
+        <div class="carousel-track" id="carouselTrack">
+          <!-- Tiles injected cleanly by script.js -->
+        </div>
+      </div>
+
+      <!-- Progress Bar & Step Dots -->
+      <div class="container carousel-footer">
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <div class="carousel-dots" id="carouselDots" aria-label="Slide pagination"></div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <span class="section-eyebrow">02 / ABOUT ME</span>
+          <h2 class="section-title">
+            Driven by <em class="serif-italic">layering</em>, texture &amp; bold type.
+          </h2>
+          <p class="about-lead">
+            Hey, I’m <strong>Not.Ybhav</strong> — I genuinely enjoy creating creative artworks,
+            posters, graphic designs, typography, and album covers.
+          </p>
+          <p class="about-body">
+            My workflow blends crisp subject masking, halftone and film-grain textures, and
+            expressive display typography to turn anime characters, musicians, athletes, and
+            products into high-impact visual posters. Whether it’s a minimal moody cover or a
+            maximalist grunge collage, every piece is built to catch the eye in a single glance.
+          </p>
+
+          <div class="about-signature">
+            <span class="mono-tag">SIGNATURE // @NOT.YBHAV</span>
+            <span class="mono-tag">FOCUS // POSTERS • TYPOGRAPHY • COVERS</span>
+          </div>
+        </div>
+
+        <div class="disciplines-grid">
+          <article class="discipline-card">
+            <span class="card-index">01</span>
+            <h3>Poster Masking</h3>
+            <p>
+              Layered character cutouts, depth-driven typography weaving, and atmospheric
+              lighting blends.
+            </p>
+          </article>
+          <article class="discipline-card">
+            <span class="card-index">02</span>
+            <h3>Graphic Design</h3>
+            <p>
+              High-energy visual compositions for streetwear, automotive, sports, and pop-culture
+              tributes.
+            </p>
+          </article>
+          <article class="discipline-card">
+            <span class="card-index">03</span>
+            <h3>Typography &amp; Editorial</h3>
+            <p>
+              Distressed display headers, magazine-inspired spreads, and structured brutalist
+              layouts.
+            </p>
+          </article>
+          <article class="discipline-card">
+            <span class="card-index">04</span>
+            <h3>Album Covers</h3>
+            <p>
+              Moody, grain-rich single and EP cover art crafted to match the sonic identity of the
+              track.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-eyebrow">03 / CONTACT</span>
+          <h2 class="section-title">
+            Let’s create something <em class="serif-italic">iconic</em>.
+          </h2>
+          <p class="contact-lead">
+            Looking for custom poster masking, an album or single cover, or standout graphic
+            design? Reach out directly via email or socials below.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-card">
+              <div class="contact-card-top">
+                <span class="contact-platform">EMAIL</span>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  data-copy="notybhav@gmail.com"
+                  aria-label="Copy email address"
+                >
+                  Copy
+                </button>
+              </div>
+              <a href="mailto:notybhav@gmail.com" class="contact-value">notybhav@gmail.com</a>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-top">
+                <span class="contact-platform">INSTAGRAM</span>
+                <span class="external-arrow" aria-hidden="true">↗</span>
+              </div>
+              <a
+                href="https://www.instagram.com/not.ybhav/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-value"
+              >
+                @not.ybhav
+              </a>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-top">
+                <span class="contact-platform">PINTEREST</span>
+                <span class="external-arrow" aria-hidden="true">↗</span>
+              </div>
+              <a
+                href="https://www.pinterest.com/NotYbhav/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-value"
+              >
+                NotYbhav
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Commission Brief Builder -->
+        <form class="brief-form" id="briefForm">
+          <div class="brief-header">
+            <span class="mono-tag">QUICK INQUIRY</span>
+            <h3>Send a Commission Brief</h3>
+          </div>
+
+          <div class="field-group">
+            <label for="clientName">Your Name / Handle</label>
+            <input
+              type="text"
+              id="clientName"
+              name="clientName"
+              placeholder="e.g. Alex / @alexmusic"
+              required
+            />
+          </div>
+
+          <div class="field-group">
+            <label for="projectType">Project Type</label>
+            <select id="projectType" name="projectType">
+              <option value="Poster Masking">Poster Masking</option>
+              <option value="Album / Single Cover">Album / Single Cover</option>
+              <option value="Graphic Design">Graphic Design</option>
+              <option value="Typography / Editorial">Typography &amp; Editorial</option>
+              <option value="Custom Artwork">Custom Artwork</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label for="projectNotes">Concept / Idea</label>
+            <textarea
+              id="projectNotes"
+              name="projectNotes"
+              rows="4"
+              placeholder="Describe the subject, mood, colors, or references you have in mind..."
+              required
+            ></textarea>
+          </div>
+
+          <div class="brief-actions">
+            <button type="submit" class="btn btn-primary">Open in Email ↗</button>
+            <button type="button" class="btn btn-ghost" id="copyBriefBtn">
+              Copy Brief for DM
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 <strong>NOT.YBHAV</strong> — Graphic Design &amp; Poster Masking</p>
+      <div class="footer-links">
+        <a href="mailto:notybhav@gmail.com">notybhav@gmail.com</a>
+        <a href="https://www.instagram.com/not.ybhav/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.pinterest.com/NotYbhav/" target="_blank" rel="noopener noreferrer">Pinterest</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Color Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">
+        ✕
+      </button>
+
+      <div class="lightbox-media">
+        <img id="lightboxImg" src="" alt="" />
+      </div>
+
+      <div class="lightbox-info">
+        <div class="lightbox-meta">
+          <span class="lightbox-index" id="lightboxIndex">01 / 13</span>
+          <span class="lightbox-tag" id="lightboxTag">Poster Masking</span>
+        </div>
+        <h3 id="lightboxTitle">Artwork Title</h3>
+        <p id="lightboxDesc">Artwork description</p>
+
+        <div class="lightbox-nav">
+          <button type="button" class="ctrl-btn ctrl-arrow" id="lbPrev" aria-label="Previous artwork">
+            ← Prev
+          </button>
+          <button type="button" class="ctrl-btn ctrl-arrow" id="lbNext" aria-label="Next artwork">
+            Next →
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
